@@ -1,4 +1,5 @@
 name: "Manual experimental Android aab bundle generator"
+# gh-nightly-ci: off
 on:
   workflow_dispatch:
 
